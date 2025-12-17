@@ -12,22 +12,18 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 7f38896654980444d858efdc4c5ada3a, type: 3}
   m_Name: Active Square Texture Data
   m_EditorClassIdentifier: 
-  tresholdVal: 100
+  tresholdVal: 10
   activeSquareTextures:
-  - texture: {fileID: 21300000, guid: 44cced520ecfd9f4292979a4fe8268c4, type: 3}
-    squareColor: 2
-  - texture: {fileID: 21300000, guid: 3d6064e2e1cd7214e9f67f3a68f494fb, type: 3}
+  - texture: {fileID: 2193479657588290036, guid: c902e08bd83e04947b6e8d7f31f385be, type: 3}
     squareColor: 1
-  - texture: {fileID: 21300000, guid: fe3e0a556829be24bb87c912d79e872d, type: 3}
+  - texture: {fileID: -8929440768489705544, guid: c902e08bd83e04947b6e8d7f31f385be, type: 3}
+    squareColor: 6
+  - texture: {fileID: 2631046323181635569, guid: c902e08bd83e04947b6e8d7f31f385be, type: 3}
+    squareColor: 2
+  - texture: {fileID: 2976135448196196091, guid: c902e08bd83e04947b6e8d7f31f385be, type: 3}
     squareColor: 3
-  - texture: {fileID: 21300000, guid: ee12d2bc9f5c8554d97d5beb9dc4b275, type: 3}
-    squareColor: 5
-  - texture: {fileID: 21300000, guid: 4967dfcee94bddd4ba1430cb6fa1f304, type: 3}
-    squareColor: 5
-  - texture: {fileID: 21300000, guid: 17198718c5735204999fb13dc36e290f, type: 3}
+  - texture: {fileID: 4921545448054487618, guid: c902e08bd83e04947b6e8d7f31f385be, type: 3}
     squareColor: 4
-  - texture: {fileID: 21300000, guid: 054e32e11095e1d4896131bb4eed8cc1, type: 3}
-    squareColor: 7
-  - texture: {fileID: 21300000, guid: aa0c741df9dd8634c8d84fd9ba2b0e3d, type: 3}
-    squareColor: 8
-  currentColor: 2
+  - texture: {fileID: 5136199020975286519, guid: c902e08bd83e04947b6e8d7f31f385be, type: 3}
+    squareColor: 5
+  currentColor: 1

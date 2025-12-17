@@ -7,13 +7,11 @@ public class Config : MonoBehaviour
     public enum SquareColor
     {
         NotSet,
+        White,
         Red,
         Blue,
-        Orange,
-        Mint,
-        Yellow,
         Green,
-        Pink,
-        Purple
+        Orange,
+        Black
     };
 }

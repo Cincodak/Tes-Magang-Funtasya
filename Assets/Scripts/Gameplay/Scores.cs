@@ -16,7 +16,7 @@ public class Scores : MonoBehaviour
     private BestScoreData bestScore = new BestScoreData();
 
     public TextMeshProUGUI _scoreText;
-    private int currentScore;
+    public int currentScore;
 
     private string bestScoreKey = "bsdat";
 
